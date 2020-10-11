@@ -1,3 +1,5 @@
+* "lk": LIKE
+* "nlk": NOT LIKE
 * "cs": contain string (string contains value)
 * "sw": start with (string starts with value)
 * "ew": end with (string end with value)
